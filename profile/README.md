@@ -2,7 +2,7 @@
 
 **AI-driven smart agriculture platform for Aloe Vera cultivation.**
 
-AloeGreen is an integrated AI-IoT system designed to support Aloe Vera farmers through data-driven decision-making. The platform combines real-time IoT sensing, machine learning inference, and a mobile-first application to deliver actionable insights across the full cultivation lifecycle — from disease detection and nutrient management to yield prediction and market analysis.
+AloeGreen is an integrated AI-IoT system designed to support Aloe Vera farmers through data-driven decision-making. The platform combines real-time IoT sensing, machine learning inference, and a mobile-first application to deliver actionable insights across the full cultivation lifecycle - from disease detection and nutrient management to yield prediction and market analysis.
 
 The system addresses the limitations of fragmented agricultural tools by consolidating multiple analytical components into a unified decision-support framework.
 
@@ -10,7 +10,7 @@ The system addresses the limitations of fragmented agricultural tools by consoli
 
 ## Repositories
 
-### 1. Mobile Application — `aloeGreen/`
+### 1. Mobile Application - `aloeGreen/`
 
 Farmer-facing mobile interface for real-time farm monitoring, image-based disease detection, and AI-powered recommendations.
 
@@ -19,7 +19,7 @@ Farmer-facing mobile interface for real-time farm monitoring, image-based diseas
 
 ---
 
-### 2. API Services — `aloeGreen-BE/`
+### 2. API Services - `aloeGreen-BE/`
 
 Core backend responsible for IoT data ingestion, machine learning inference, business logic, and module orchestration.
 
@@ -36,7 +36,7 @@ Core backend responsible for IoT data ingestion, machine learning inference, bus
 
 ---
 
-### 3. Commercial Website — `AloeGreenWeb/`
+### 3. Commercial Website - `AloeGreenWeb/`
 
 Public-facing site for product presentation, project information, and user onboarding.
 
@@ -74,13 +74,13 @@ This architecture enables continuous data collection, real-time monitoring, and 
 
 ## Key Capabilities
 
-- **Real-time monitoring** — Continuous environmental and soil sensing via IoT devices
-- **Disease detection** — Image-based classification with treatment guidance
-- **Yield prediction** — Forecast-informed modelling integrating future climate projections
-- **Fertilizer recommendation** — Soil-data-driven suggestions with historical tracking
-- **Price forecasting** — Market analysis to support harvest and sales decisions
+- **Real-time monitoring** - Continuous environmental and soil sensing via IoT devices
+- **Disease detection** - Image-based classification with treatment guidance
+- **Yield prediction** - Forecast-informed modelling integrating future climate projections
+- **Fertilizer recommendation** - Soil-data-driven suggestions with historical tracking
+- **Price forecasting** - Market analysis to support harvest and sales decisions
 
-The system draws from multiple data sources — IoT sensor streams, image data, structured agricultural datasets, and market records — to generate integrated, context-aware insights.
+The system draws from multiple data sources - IoT sensor streams, image data, structured agricultural datasets, and market records - to generate integrated, context-aware insights.
 
 ---
 
@@ -96,4 +96,4 @@ The objective is to improve productivity, reduce cultivation uncertainty, and su
 
 This platform is based on the study:
 
-> *AloeGreen: Smart IoT-Based System for Aloe Vera* — demonstrating how the integration of real-time IoT sensing with machine learning can enhance agricultural decision-making by combining continuous monitoring with predictive analytics.
+> *AloeGreen: Smart IoT-Based System for Aloe Vera* - demonstrating how the integration of real-time IoT sensing with machine learning can enhance agricultural decision-making by combining continuous monitoring with predictive analytics.
